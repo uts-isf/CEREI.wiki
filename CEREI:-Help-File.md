@@ -1,4 +1,5 @@
 # Table of Contents
+<!-- TOC generated with https://freelance-tech-writer.github.io/table-of-contents-generator/index.html -->
 * [Aim](#aim)
 * [Building CEREI from source code](#building-cerei-from-source-code)
    * [Tool Installation](#tool-installation)
