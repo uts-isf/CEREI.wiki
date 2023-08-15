@@ -42,8 +42,8 @@ Building CEREI from source code requires technical knowledge of developing java 
 2.  Compile the code.
 3.  Create a .jar file.
 4.  Optional - Create a java run-time environment that contains the java base and desktop modules as a minimum. The repository has a
-    functional jre in the sub-directory `smalljre`.
-5.  Optional - Use Launch4j (or similar) to create a Windows executable that references the small jre. The repository has a launch4j configuration file (at dist/energyCalculator3.xml) that can be edited and used with launch4j.
+    functional jre `smalljre` in the sub-directory app/vi1.0/smalljre.
+5.  Optional - Use Launch4j (or similar) to create a Windows executable that references the small jre. The repository has a launch4j configuration file (at ./tools/CEREI.xml) that can be edited and used with launch4j.
 6.  Optional - Create a .zip archive that contains the Windows executable and two sub-directories:
     -   **smalljre** (or as configured in the launch4j configuration file) - that contains the java run-time environment.
     -   **help** - that contains html help instructions. This directory must contain `CEREI.htm` as the initial entry point into the help instructions.
