@@ -75,7 +75,7 @@ The interface for CEREI is presented in the **Figure 1**.
 
 <div align="center">
 
-![CERI_Interface](https://github.com/uts-isf/CEREI/assets/63223580/f1542a9b-7e96-4a16-8f60-ef932fd4f3c4)
+![CERI_Interface](https://github.com/uts-isf/CEREI/assets/63223580/19c3e05e-f65b-4698-a69d-21799055b771)
 
 **Figure 1. CEREI tool interface.**
 
@@ -93,7 +93,7 @@ CEREI generates four outputs, highlighted by the ***green*** box. Therefore, to 
 
 <div align="center">
 
-![CERI_Interface_Marked](https://github.com/uts-isf/CEREI/assets/63223580/19155d9c-9b08-4601-934b-10679a5adc0c)
+![CERI_Interface_Marked](https://github.com/uts-isf/CEREI/assets/63223580/cecbccd7-330a-4dca-bb97-9f07d8b19ea1)
 
 **Figure 2. CEREI tool operating steps.**
 </div>
@@ -294,7 +294,7 @@ The input provides the summary of the reference energy bill (business as usual b
 
 <div align="center">
 
-![Input_6](https://github.com/uts-isf/CEREI/assets/63223580/73d04f26-5f9a-42ef-abd6-dd89e306f38f)
+![Input_6](https://github.com/uts-isf/CEREI/assets/63223580/d8cfee9e-f0f2-40fd-9593-fae31f9c1eeb)
 
 **Figure 10. Business-as-Usual Bill.**
 </div>
@@ -348,7 +348,7 @@ CEREI produces four outputs (See **Figure 2**). The outputs can be generated sep
 
 <div align="center">
 
-![Choice of Inputs](https://github.com/uts-isf/CEREI/assets/63223580/25fe43ae-cc8e-4e82-bfc7-bcf207f3555f)
+![Choice of Inputs](https://github.com/uts-isf/CEREI/assets/63223580/4f16bd5e-4663-45c4-a74d-bfffb3e2d5a5)
 
 **Figure 13. Necessary inputs needed to produce the required output(s).**
 </div>
@@ -359,7 +359,7 @@ Each of the four are briefly discussed below.
 
 ***Output 1*** provides the detailed and annual summary of the energy bill in the "*Energy Bill*" tab in the CEREI interface (See **Figure 2**).
 
-***The positive $ values indicate cost, while the negative $ values indicate credit***.
+***Positive $ values indicate cost and negative $ values indicate credit***.
 
 Inputs required to generate ***Output 1*** can be found in **Figure 13**.
 
@@ -367,7 +367,7 @@ A sample annual summary energy bill is shown in **Figure 14**. This annual summa
 
 <div align="center">
 
-![CERI_Output_1_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/95325085-a87d-4d00-b52f-685e14f20533)
+![CERI_Output_1_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/f3a2f66b-3656-4fae-9ec5-c2d8b4ab2114)
 
 **Figure 14. A sample annual summary energy bill as part of Output 1 (Energy Cost).**
 </div>
@@ -377,7 +377,7 @@ The detailed monthly energy bill can also be exported and saved as a CSV file by
 
 <div align="center">
 
-![Output 1 Details](https://github.com/uts-isf/CEREI/assets/63223580/c8260113-2177-4082-8f37-9888a8ee44b7)
+![Output 1 Details](https://github.com/uts-isf/CEREI/assets/63223580/41e4e6fa-a900-4e7f-be42-b9a0a1c81d6e)
 
 **Figure 15. A sample extract of the monthly detailed energy bill for NMI1 - as part of Output 1 (Energy Cost).**
 </div>
@@ -386,13 +386,15 @@ The detailed monthly energy bill can also be exported and saved as a CSV file by
 
 ***Output 2*** provides the annual summary of the Price Efficiency Index (PEI) in the 'Price Efficiency Index (PEI)' tab in the CEREI interface (See **Figure 2**).
 
+***PEI value > 1 indicates higher operating cost and PEI < 1 indicates the effective economic operation***.
+
 Inputs required to generate ***Output 2*** can be found in **Figure 13**.
 
 A sample annual summary PEI is shown in **Figure 16**. This summary of results can be exported and saved as a CSV file by clicking the "*Save Price Efficiency Index (PEI) - Summary*" button in **Figure 16**.
 
 <div align="center">
 
-![Output 1 Details](https://github.com/uts-isf/CEREI/assets/63223580/c8260113-2177-4082-8f37-9888a8ee44b7)
+![CERI_Output_2_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/572d31aa-b106-448c-9171-3f92ebfd1a69)
 
 **Figure 16. A sample Output 2 - Price Efficiency Index (PEI).**
 </div>
@@ -401,7 +403,7 @@ A sample annual summary PEI is shown in **Figure 16**. This summary of results c
 
 ***Output 3*** provides annual summary of the potential savings by comparing the summary annual energy bill from ***Output 1*** (See [Output 1](#output-1-energy-bill)) with the user-provided business-as-usual bill in ***Input 6*** (See [Input 6](#input-6-business-as-usual-bill)). The summary is displayed under the "*Potential Saving*" tab on the CEREI interface (See **Figure 2**).
 
-***The positive $ values indicate cost, while the negative $ values indicate credit***.
+***{Positive $ values indicate saving and negative $ values indicate extra cost over the BAU energy bill***.
 
 Inputs required to generate ***Output 3*** can be found in **Figure 13**.
 
@@ -409,7 +411,7 @@ A sample annual summary of potential savings is shown in **Figure 14**. This res
 
 <div align="center">
 
-![CERI_Output_3_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/a2714dc8-16cf-4db9-8099-f2e1faf3c11c)
+![CERI_Output_3_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/913009ac-bef0-4658-964b-80d1b440dd95)
 
 **Figure 17. A sample Output 3 - Potential Savings.**
 </div>
@@ -418,23 +420,22 @@ A sample annual summary of potential savings is shown in **Figure 14**. This res
 
 ***Output 4*** provides the detailed and annual life-cycle cost assessment under the "*Life-cycle Cost Assessment*" tab in the CEREI interface (See **Figure 2**).
 
-***The negative $ values indicate cost, while the positive $ values indicate revenue***.
+***Negative $ values indicate cost and positive $ values indicate revenue***.
 
 Inputs required to generate Output 4 can be found in **Figure 13**.
 
 A summary of the life cycle cost assessment sample is shown in **Figure 18**. This annual summary can be exported and saved as CSV file by clicking the "*Save Life-cycle Cost Assessment - 'Summary'*" button in **Figure 18**. The detailed life-cycle assessment results (see **Figure 19**) can also be exported and saved by clicking on the "*Save Life-Cycle Cost Assessment - Detail*" button as shown in **Figure 18**.
 
-
 <div align="center">
 
-![CERI_Output_4_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/8e1fc80b-c825-4c20-8d59-a353c5605e84)
+![CERI_Output_4_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/92f8206f-7417-4270-ae56-be614e563b6b)
 
 **Figure 18. A sample Output 4 - Life-cycle cost analysis summary.**
 </div>
 
 <div align="center">
 
-![Output 4 Details](https://github.com/uts-isf/CEREI/assets/63223580/75833ae1-b8ca-4752-af11-07abb5ce9be5)
+![Output 4 Details - Case 15](https://github.com/uts-isf/CEREI/assets/63223580/6e478531-090c-4f58-bbd0-ca73d92df583)
 
 **Figure 19. A sample Output 4 - Life-cycle cost analysis details.**
 </div>
