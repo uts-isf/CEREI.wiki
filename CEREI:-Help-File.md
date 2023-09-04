@@ -75,7 +75,7 @@ The interface for CEREI is presented in the **Figure 1**.
 
 <div align="center">
 
-![CERI_Interface](https://github.com/uts-isf/CEREI/assets/63223580/19c3e05e-f65b-4698-a69d-21799055b771)
+![CERI_Interface](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/CERI_Interface.png)
 
 **Figure 1. CEREI tool interface.**
 
@@ -93,7 +93,7 @@ CEREI generates four outputs, highlighted by the ***green*** box. Therefore, to 
 
 <div align="center">
 
-![CERI_Interface_Marked](https://github.com/uts-isf/CEREI/assets/63223580/cecbccd7-330a-4dca-bb97-9f07d8b19ea1)
+![CERI_Interface_Marked](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/CERI_Interface_Marked.png)
 
 **Figure 2. CEREI tool operating steps.**
 </div>
@@ -154,7 +154,7 @@ This part defines the tariff structure and meter-specific information. This is s
 
 <div align="center">
 
-![Input_1_part_1](https://github.com/uts-isf/CEREI/assets/63223580/c7f0653e-e5fb-4c7b-bbb5-4c9987aefad1)
+![Input_1_part_1](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_1_part_1.png)
 
 **Figure 3. Part 1 of Input 1 - Network Tariff.**
 </div>
@@ -178,10 +178,10 @@ Accordingly, **Figure 3** contains the following items:
 
 |**Scenario** | **Meter Connection** |
 | ----------- | -------------------- |
-| Scenario 1 - No generation | ![Scenario 1](https://github.com/uts-isf/CEREI/assets/63223580/b62b26c9-f860-4b3d-a9e6-d8724f08e201)|                                         
-| Scenario 2 - On-site generation connected to a separate meter  | ![Scenario 2](https://github.com/uts-isf/CEREI/assets/63223580/e46028f5-49a3-4439-b0a2-86bbeebbfd57)|
-| Scenario 3 - On-site generation connected with one existing meter | ![Scenario 3](https://github.com/uts-isf/CEREI/assets/63223580/ddb94c5f-545d-4578-b041-04d4ae12f481) |
-| Scenario 4 - On-site generation connected with all existing meters| ![Scenario 4](https://github.com/uts-isf/CEREI/assets/63223580/19357ef2-2047-4626-9fa5-a1271b60b82d) |
+| Scenario 1 - No generation | ![Scenario 1](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Scenario_1.png)|                                         
+| Scenario 2 - On-site generation connected to a separate meter  | ![Scenario 2](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Scenario_2.png)|
+| Scenario 3 - On-site generation connected with one existing meter | ![Scenario 3](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Scenario_3.png) |
+| Scenario 4 - On-site generation connected with all existing meters| ![Scenario 4](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Scenario_4.png) |
 </div>
 
 ### Part 2: Definition of tariff and network charges
@@ -190,7 +190,7 @@ This part defines the tariff and network charges that are applicable for all NMI
 
 <div align="center">
 
-![Input_1_part_2](https://github.com/uts-isf/CEREI/assets/63223580/f63a967c-835f-483e-a882-d1f1cbcc95d3)
+![Input_1_part_2](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_1_part_2.png)
 
 **Figure 4. Part 2 of Input 1 - Network Tariff.**
 </div>
@@ -223,7 +223,7 @@ This part defines the monthly meter-specific parameters for an entire year (12 m
 
 <div align="center">
 
-![Input_1_part_3](https://github.com/uts-isf/CEREI/assets/63223580/37c968d7-7e6f-47af-a06f-a4f577226510)
+![Input_1_part_3](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_1_part_3.png)
 
 **Figure 5. Part 3 of Input 1 - Network Tariff.**
 </div>
@@ -245,7 +245,7 @@ Information relation to all the meters listed in the ***Input 2** (See [Input 2]
 
 <div align="center">
 
-![Input_2](https://github.com/uts-isf/CEREI/assets/63223580/ec2bfb63-d88e-497b-bc05-996fbe11a81f)
+![Input_2](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_2.png)
 
 **Figure 6. Input 2 - Energy usage.**
 </div>
@@ -258,7 +258,7 @@ The input provides the price data for the spot market in $/kWh. In this study, A
 
 <div align="center">
 
-![Input_3](https://github.com/uts-isf/CEREI/assets/63223580/4158f627-085a-400f-88c3-20b325cd4c39)
+![Input_3](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_3.png)
 
 **Figure 7. Input 3 - Energy cost.**
 </div>
@@ -272,7 +272,7 @@ The input provides the on-site energy generation data in kWh. The data resolutio
 
 <div align="center">
 
-![Input_4](https://github.com/uts-isf/CEREI/assets/63223580/856ce53e-ec41-4909-a852-6ab10ac4950d)
+![Input_4](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_4.png)
 
 **Figure 8. Input 4 - Energy generated.**
 </div>
@@ -283,7 +283,7 @@ The input provides the data on the input tariff rate in $/kWh. The data resoluti
 
 <div align="center">
 
-![Input_5](https://github.com/uts-isf/CEREI/assets/63223580/546d341b-7936-47ae-91d9-3361e72df6f8)
+![Input_5](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_5.png)
 
 **Figure 9. Feed-in tariff.**
 </div>
@@ -294,7 +294,7 @@ The input provides the summary of the reference energy bill (business as usual b
 
 <div align="center">
 
-![Input_6](https://github.com/uts-isf/CEREI/assets/63223580/d8cfee9e-f0f2-40fd-9593-fae31f9c1eeb)
+![Input_6](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_6.PNG)
 
 **Figure 10. Business-as-Usual Bill.**
 </div>
@@ -312,7 +312,7 @@ The input provides all component details and the associated essential economic p
     A sample extract is shown in **Figure 11**.
 <div align="center">
 
-![Input_7_Part_1](https://github.com/uts-isf/CEREI/assets/63223580/e3acf10f-fff9-4bdb-9921-81f4b7fd198e)
+![Input_7_Part_1](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_7_Part_1.png)
 
 **Figure 11. Default parameters within Input 7 - Life-cycle Cost Parameters.**
 </div>
@@ -337,7 +337,7 @@ A sample extract is shown in **Figure 12**.
 
 <div align="center">
 
-![Input_7_Part_2](https://github.com/uts-isf/CEREI/assets/63223580/2f9c0f52-186e-425c-b82a-fb718e498a2a)
+![Input_7_Part_2](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/input_images/Input_7_Part_2.png)
 
 **Figure 12. Component specific parameters within Input 7 - Life-cycle Cost Parameters.**
 </div>
@@ -348,7 +348,7 @@ CEREI produces four outputs (See **Figure 2**). The outputs can be generated sep
 
 <div align="center">
 
-![Choice of Inputs](https://github.com/uts-isf/CEREI/assets/63223580/4f16bd5e-4663-45c4-a74d-bfffb3e2d5a5)
+![Choice of Inputs](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Choice_of_Inputs.png)
 
 **Figure 13. Necessary inputs needed to produce the required output(s).**
 </div>
@@ -367,7 +367,7 @@ A sample annual summary energy bill is shown in **Figure 14**. This annual summa
 
 <div align="center">
 
-![CERI_Output_1_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/f3a2f66b-3656-4fae-9ec5-c2d8b4ab2114)
+![CERI_Output_1_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/output_images/CERI_Output_1_Summary_Case_Study_15.png)
 
 **Figure 14. A sample annual summary energy bill as part of Output 1 (Energy Cost).**
 </div>
@@ -377,7 +377,7 @@ The detailed monthly energy bill can also be exported and saved as a CSV file by
 
 <div align="center">
 
-![Output 1 Details](https://github.com/uts-isf/CEREI/assets/63223580/41e4e6fa-a900-4e7f-be42-b9a0a1c81d6e)
+![Output 1 Details](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/output_images/Output_1_Details_Case_15.png)
 
 **Figure 15. A sample extract of the monthly detailed energy bill for NMI1 - as part of Output 1 (Energy Cost).**
 </div>
@@ -394,7 +394,7 @@ A sample annual summary PEI is shown in **Figure 16**. This summary of results c
 
 <div align="center">
 
-![CERI_Output_2_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/572d31aa-b106-448c-9171-3f92ebfd1a69)
+![CERI_Output_2_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/output_images/CERI_Output_2_Summary_Case_Study_15.png)
 
 **Figure 16. A sample Output 2 - Price Efficiency Index (PEI).**
 </div>
@@ -411,7 +411,7 @@ A sample annual summary of potential savings is shown in **Figure 14**. This res
 
 <div align="center">
 
-![CERI_Output_3_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/913009ac-bef0-4658-964b-80d1b440dd95)
+![CERI_Output_3_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/output_images/CERI_Output_3_Summary_Case_Study_15.png)
 
 **Figure 17. A sample Output 3 - Potential Savings.**
 </div>
@@ -428,14 +428,14 @@ A summary of the life cycle cost assessment sample is shown in **Figure 18**. Th
 
 <div align="center">
 
-![CERI_Output_4_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/assets/63223580/92f8206f-7417-4270-ae56-be614e563b6b)
+![CERI_Output_4_Summary_Case_Study_15](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/output_images/CERI_Output_4_Summary_Case_Study_15.png)
 
 **Figure 18. A sample Output 4 - Life-cycle cost analysis summary.**
 </div>
 
 <div align="center">
 
-![Output 4 Details - Case 15](https://github.com/uts-isf/CEREI/assets/63223580/6e478531-090c-4f58-bbd0-ca73d92df583)
+![Output 4 Details - Case 15](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/output_images/Output_4_Details_Case_15.png)
 
 **Figure 19. A sample Output 4 - Life-cycle cost analysis details.**
 </div>
