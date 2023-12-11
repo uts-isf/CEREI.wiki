@@ -174,9 +174,9 @@ Accordingly, **Figure 3** contains the following items:
 
 <div align="center">
 
-**Table 2. Meter connection**
+**Table 2. On-site generation configuration**
 
-|**Scenario** | **Meter Connection** |
+|**Scenario** | **On-site generation configuration** |
 | ----------- | -------------------- |
 | Scenario 1 - No generation | ![Scenario 1](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Scenario_1.png)|                                         
 | Scenario 2 - On-site generation connected to a separate meter  | ![Scenario 2](https://github.com/uts-isf/CEREI/blob/main/supporting_docs/images/main_images/Scenario_2.png)|
